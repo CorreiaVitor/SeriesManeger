@@ -44,9 +44,7 @@ class SeriesController extends Controller
     public function store(SeriesFormRequest $request)
     {
 
-        // $series = $this->seriesRepository->add($request);
-
-        $series = $request;
+        $series = $this->seriesRepository->add($request);
 
         return to_route('series.index')->with('success', "Série {$series->series_name} cadastrada com sucesso");
     }
