@@ -1,0 +1,2 @@
+# SeriesManeger
+Estudo | Laravel | Finalizado 
